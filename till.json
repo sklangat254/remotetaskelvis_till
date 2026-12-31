@@ -24,6 +24,6 @@
   "badgelimitamount" : "40",
   "showbadgeornot" : "True",
   "till" : ".",
-  "payhero" : "https://elvis-api2.onrender.com",
-  "activateaccapi" : "https://payhero-api.onrender.com"
+  "payhero" : "https://closed-apps-payment-api.onrender.com",
+  "activateaccapi" : "https://closed-apps-payment-api.onrender.com"
 }
